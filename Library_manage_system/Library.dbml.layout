@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ordesignerObjectsDiagram dslVersion="1.0.0.0" absoluteBounds="0, 0, 11, 9.25" name="Library">
+  <DataContextMoniker Name="/LibraryDataContext" />
+  <nestedChildShapes>
+    <classShape Id="622e5f7d-2274-439c-8705-b4fdde9df1a7" absoluteBounds="0.75, 7.25, 2, 1.3525109863281255">
+      <DataClassMoniker Name="/LibraryDataContext/Administrator" />
+      <nestedChildShapes>
+        <elementListCompartment Id="70bc72e1-e172-4803-91aa-29d18daa8a4d" absoluteBounds="0.765, 7.71, 1.9700000000000002, 0.792510986328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="657d5fad-3abf-4cd0-a28c-b3e38c3f1651" absoluteBounds="0.75, 1.25, 2, 1.7220992024739579">
+      <DataClassMoniker Name="/LibraryDataContext/Book" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1c470b4f-0045-42d5-a417-7f93873789e4" absoluteBounds="0.765, 1.71, 1.9700000000000002, 1.1620992024739583" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="d3a62bbc-0c00-428c-9ddf-1c4725c83466" absoluteBounds="3.5, 0.75, 2, 2.0916874186197916">
+      <DataClassMoniker Name="/LibraryDataContext/BorrowRecord" />
+      <nestedChildShapes>
+        <elementListCompartment Id="1ceba81e-e851-40a2-aaa5-fae95d5d512e" absoluteBounds="3.515, 1.21, 1.9700000000000002, 1.5316874186197915" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="6a4c9051-67f3-4381-974a-8f261aed9bd3" absoluteBounds="3.75, 7.25, 2, 1.7220992024739577">
+      <DataClassMoniker Name="/LibraryDataContext/BorrowSetting" />
+      <nestedChildShapes>
+        <elementListCompartment Id="3468ce37-f8d5-4f5c-a727-9026ea301336" absoluteBounds="3.765, 7.71, 1.9700000000000002, 1.1620992024739583" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="69a1567b-12e4-4f05-ba2d-436b22d68b98" absoluteBounds="4.125, 4.875, 2, 1.7220992024739577">
+      <DataClassMoniker Name="/LibraryDataContext/ReaderIri" />
+      <nestedChildShapes>
+        <elementListCompartment Id="81a94fd4-05ac-4713-9549-42ada748551f" absoluteBounds="4.1400000000000006, 5.335, 1.9700000000000002, 1.1620992024739583" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <classShape Id="e2a0d5d3-4497-495a-9b23-b3e15135a371" absoluteBounds="0.75, 4, 2, 1.3525109863281246">
+      <DataClassMoniker Name="/LibraryDataContext/Reader" />
+      <nestedChildShapes>
+        <elementListCompartment Id="39607f29-db7f-40cd-ba82-cb7dd2b797d1" absoluteBounds="0.765, 4.46, 1.9700000000000002, 0.792510986328125" name="DataPropertiesCompartment" titleTextColor="Black" itemTextColor="Black" />
+      </nestedChildShapes>
+    </classShape>
+    <associationConnector edgePoints="[(2.75 : 2.0458437093099); (3.5 : 2.0458437093099)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/LibraryDataContext/Book/Book_BorrowRecord" />
+      <nodes>
+        <classShapeMoniker Id="657d5fad-3abf-4cd0-a28c-b3e38c3f1651" />
+        <classShapeMoniker Id="d3a62bbc-0c00-428c-9ddf-1c4725c83466" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 4.40625); (3.78125 : 4.40625); (3.78125 : 2.84168741861979)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/LibraryDataContext/Reader/Reader_BorrowRecord" />
+      <nodes>
+        <classShapeMoniker Id="e2a0d5d3-4497-495a-9b23-b3e15135a371" />
+        <classShapeMoniker Id="d3a62bbc-0c00-428c-9ddf-1c4725c83466" />
+      </nodes>
+    </associationConnector>
+    <associationConnector edgePoints="[(2.75 : 5.11375549316406); (4.125 : 5.11375549316406)]" fixedFrom="Algorithm" fixedTo="Algorithm">
+      <AssociationMoniker Name="/LibraryDataContext/Reader/Reader_ReaderIri" />
+      <nodes>
+        <classShapeMoniker Id="e2a0d5d3-4497-495a-9b23-b3e15135a371" />
+        <classShapeMoniker Id="69a1567b-12e4-4f05-ba2d-436b22d68b98" />
+      </nodes>
+    </associationConnector>
+  </nestedChildShapes>
+</ordesignerObjectsDiagram>

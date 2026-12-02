@@ -1,0 +1,17 @@
+.vs/
+[Bb]in/
+[Oo]bj/
+IRISCode/
+/output/
+/tmp/
+
+*.user
+*.suo
+*.pdb
+*.bak
+*.mdf
+*.ldf
+*.ndf
+*.bacpac
+*.rar
+*.zip
